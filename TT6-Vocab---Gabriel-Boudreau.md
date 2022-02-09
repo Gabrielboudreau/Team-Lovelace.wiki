@@ -55,13 +55,31 @@ Metadata is the data defining the characteristics of other data. It is typically
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4FrDQf0plPj50w7MAJXGFJvErajKxOv6Eta9j17q2ryiEl3wAr92_e3KefUK8W6vdqbw:https://bytesofgigabytes.com/IMAGES/Networking/HTTPcommuncation/http%2520communication.png&amp;usqp=CAU" alt="How HTTP request and response works – BytesofGigabytes"/>
 
 ## Blueprints
+* Using blueprints allows for code segments to link to a main segment in a logical way. It allows for the you to import and organize code in an effective way that makes it easier to traceback and connect certain pieces together. It also is effective in fixing errors as certain sections of code are isolated and thereby easier to troubleshoot. 
 
 ## MVC
+* MVC (Model View Control) is a software pattern that separates different aspects of a software program. These aspects can be assigned a term that correlates to the name, with a model, a view, and a controller. This can be used as a baseline framework in web development. The model is the data that a user may work with and is the data being transferred between the view and controller. The View is the user-interface of the application and displays data using the model object. The controller is the interface between the view and the model that can process requests. 
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKewXZNyHq1NBE788ZO_oyp9abK__Jsjbj6A1jfLT7BCB5R3BUY58Jshnng3HWsTrWCU:https://media.geeksforgeeks.org/wp-content/uploads/20210629165722/mvc.png&amp;usqp=CAU" alt="Benefit of using MVC - GeeksforGeeks"/>
 
 ## Code Sequence, Procedures/Functions, Procedural Abstraction
 
+* Code sequence refers to the order in which actions must be performed within the code. The code will break when the sequence is finished being carried out. 
+* A procedure or function is a small segment of code with specific instructions small intended purpose (a program of calculation) that contributes to an overall picture. This purpose is enacted every time a procedure or function is called by the main segment of the program. It is like a recipe to make a sauce that can be added to the rest of a dish, that can be referenced whenever it is needed. 
+* Procedural abstraction is a set of parameters that describe what we want a procedure to do. This does not tell the procedure how to do it.
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS13hw6SD2JGYpnsPenJ_rYu-tSBazD-G5O9P1ez4vej7miyJGPbVFxlMCLmXLjSs8jz4g:https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-004-computation-structures-spring-2017/c12/c12s1/Slide02.png&amp;usqp=CAU" alt="12.1 Annotated Slides | 12 Procedures and Stacks | Computation Structures |  Electrical Engineering and Computer Science | MIT OpenCourseWare"/>
+
 ## OOP, Class, Attribute, Method, Object
-
+* An object is a variable, data structure, function, or method that can be defined. 
+* A class is written by a programmer in order to create and object with certain defined properties and methods that are similar to all objects within the class. For example American, Provolone, Pepper-Jack would all be a class of cheese.  
+* An attribute refers to a defined property given to an object. This refers to the unique characteristics of an object located within a class. 
+* A method is a procedure that can be associated with a message and an object. This procedure performs certain operations on a variable thereby producing an output. 
+* OOP (object orientated programming) is a way of programming that focuses on objects and how they interact with one another. These objects contain data and is something defined by an attribute and method. 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVBNObLyhvDwdzdyDmgAVaJtFzmNqd5azmtZn-FrYXD_QstzFxQ79l0IB_GiUGCkUvOPw:https://www.imaginarycloud.com/blog/content/images/2021/07/OOP_4p.png&amp;usqp=CAU" alt="The do&#39;s and don&#39;ts of OOP"/>
 ## CRUD
-
+* CRUD are the four basic types of functionality when building APIs or utilizing persistent storage. They stand for Create, Read, Update, and Delete. Create allows the user to add new entries; read is retrieve or view existing entries; update is editing entries; deleting allows for the removal of existing entries. One common example of CRUD utilization is in Representational State Transfer APIs, or REST API. With REST APIs, CRUD is mapped to the HTTP methods, Post, Get, Put, and Delete respectively.
 ## Sort, Search-Linear/Binary
+* Sorting is the process of ordering data in an increasing or decreasing method. They can be done on strings, numbers, records, and files.
+* Linear search is the simplest method of searching for an element in a data set, and does so by examining an element until a match is found, starting at the beginning of the data set and moving to the end. The program terminates once the linear search finds its target.
+* Binary search is a search algorithm that fetches data from a sorted list, and divides the data in half until the value is located. Each section divided by half is known as an iteration. In most cases, binary search is much faster than linear search.
