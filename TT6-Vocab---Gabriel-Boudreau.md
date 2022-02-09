@@ -33,7 +33,9 @@ Metadata is the data defining the characteristics of other data. It is typically
 * Protocols are organized into layers: The first being the application layer, the transport layer, the network layer, and the link layer.
 * TCP (transmission control protocol) is used with IP to ensure reliable transport of packets. It solves many problems with packets such as corrupted, out of order, and duplicate packets. It contains IP data, the source port, and other important metadata. 
 * IP or internet protocol address gives every device on the internet and identifiable and trackable address that is unique to each individual network. 
-* A web browser uses two protocols
+* A web browser uses two protocols, a domain name system protocol and a hypertext transfer protocol, or HTTP
+![](https://www.google.com/urlsa=i&url=https%3A%2F%2Fdocs.intersystems.com%2Flatest%2Fcsp%2Fdocbook%2FDocBook.UI.Page.cls%3FKEY%3DGCSP_HTTPREQ&psig=AOvVaw3k5Nu_IyUfXAlwMM8XsPPk&ust=1644519499433000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCJDLzdim8_UCFQAAAAAdAAAAABAK)
+
 ## Library, Dependencies, Import
 
 ## Web API, REST, FETCH, Async, Request, Response
