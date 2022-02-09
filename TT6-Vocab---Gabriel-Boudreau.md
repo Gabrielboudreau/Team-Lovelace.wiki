@@ -77,6 +77,7 @@ Metadata is the data defining the characteristics of other data. It is typically
 * A method is a procedure that can be associated with a message and an object. This procedure performs certain operations on a variable thereby producing an output. 
 * OOP (object orientated programming) is a way of programming that focuses on objects and how they interact with one another. These objects contain data and is something defined by an attribute and method. 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVBNObLyhvDwdzdyDmgAVaJtFzmNqd5azmtZn-FrYXD_QstzFxQ79l0IB_GiUGCkUvOPw:https://www.imaginarycloud.com/blog/content/images/2021/07/OOP_4p.png&amp;usqp=CAU" alt="The do&#39;s and don&#39;ts of OOP"/>
+
 ## CRUD
 * CRUD are the four basic types of functionality when building APIs or utilizing persistent storage. They stand for Create, Read, Update, and Delete. Create allows the user to add new entries; read is retrieve or view existing entries; update is editing entries; deleting allows for the removal of existing entries. One common example of CRUD utilization is in Representational State Transfer APIs, or REST API. With REST APIs, CRUD is mapped to the HTTP methods, Post, Get, Put, and Delete respectively.
 ## Sort, Search-Linear/Binary
